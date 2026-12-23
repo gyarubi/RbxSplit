@@ -1,0 +1,15 @@
+# VPN profiles contain private keys
+*.conf
+
+# Written by RbxSplit next to the exe
+profile-path.txt
+game-servers.txt
+web-seen.txt
+verified-zones.txt
+
+# Build
+/toolchain/
+/obj/
+/dist/
+*.exe
+*.zip
